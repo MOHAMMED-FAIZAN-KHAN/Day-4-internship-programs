@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heading Colour</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <a class="back-link" href="index.html">&larr; Back to Practice Questions</a>
+        <h1 id="heading">Change my colour</h1>
+        <button id="changeColour">Change Colour</button>
+    </main>
+    <script>
+        $(function() {
+            $("#changeColour").click(function() {
+                $("#heading").css("color", "#dc2626");
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Content</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 40px 20px; background: #fff1f2; color: #881337; }
+        button { padding: 10px 15px; border: 0; border-radius: 8px; background: #e11d48; color: white; cursor: pointer; }
+        #studentList { max-width: 360px; padding: 14px 14px 14px 38px; border-radius: 10px; background: #ffe4e6; }
+        .back-link { display: inline-block; margin-bottom: 16px; color: #be123c; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="../index.html">&larr; Back to All Examples</a>
+    <h2>Student Dashboard</h2>
+    <button id="addStudent">Add Student</button>
+
+    <ul id="studentList">
+        <li>Neha Patel</li>
+        <li>Krishna Shah</li>
+    </ul>
+
+    <script>
+        $(function() {
+            $("#addStudent").click(function() {
+                $("#studentList").append("<li>Dhruv Joshi</li>");
+            });
+        });
+    </script>
+</body>
+</html>

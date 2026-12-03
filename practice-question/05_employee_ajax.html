@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee AJAX</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <a class="back-link" href="index.html">&larr; Back to Practice Questions</a>
+        <h2>Employee Details</h2>
+        <button id="fetchEmployee">Fetch Employee</button>
+        <div id="employee" aria-live="polite"></div>
+    </main>
+    <script>
+        $(function() {
+            $("#fetchEmployee").click(function() {
+                $("#employee").text("Loading...");
+                $.ajax({
+                    url: "https://jsonplaceholder.typicode.com/users/1",
+                    method: "GET",
+                    dataType: "json",
+                    success: function(employee) {
+                        $("#employee").empty()
+                            .append($("<h3>").text(employee.name))
+                            .append($("<p>").text("Email: " + employee.email))
+                            .append($("<p>").text("Phone: " + employee.phone))
+                            .append($("<p>").text("Company: " + employee.company.name));
+                    },
+                    error: function() {
+                        $("#employee").text("Unable to fetch employee details.");
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

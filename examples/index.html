@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Examples</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 36px 20px; font-family: Arial, sans-serif; background: #f8fafc; color: #0f172a; }
+        main { max-width: 900px; margin: 0 auto; }
+        .back-link { display: inline-block; margin-bottom: 18px; color: #64748b; text-decoration: none; }
+        .back-link:hover { color: #1d4ed8; }
+        h1 { margin: 0 0 8px; }
+        .subtitle { margin: 0 0 24px; color: #64748b; }
+        section { margin-bottom: 22px; }
+        h2 { font-size: 1rem; color: #475569; }
+        ul { list-style: none; padding: 0; display: grid; gap: 8px; }
+        li a { display: flex; justify-content: space-between; gap: 16px; padding: 12px 14px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; color: #0f172a; text-decoration: none; }
+        li a:hover { border-color: #a5b4fc; background: #eef2ff; }
+        .tag { color: #64748b; font-size: 0.82rem; }
+        @media (max-width: 600px) { li a { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <main>
+        <a class="back-link" href="../index.html">&larr; Back to Home</a>
+        <h1>jQuery Examples</h1>
+        <p class="subtitle">Browse examples by topic.</p>
+
+        <section>
+            <h2>Introduction &amp; Selectors</h2>
+            <ul>
+                <li><a href="01_first_jquery.html"><span>First jQuery Program</span><span class="tag">hide()</span></a></li>
+                <li><a href="02_selectors.html"><span>ID &amp; Class Selectors</span><span class="tag">text(), css()</span></a></li>
+                <li><a href="03_events.html"><span>Mouse &amp; Keyboard Events</span><span class="tag">mouseenter, keyup</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Effects &amp; HTML Manipulation</h2>
+            <ul>
+                <li><a href="04_effects_hide_show_toggle.html"><span>Hide, Show &amp; Toggle</span><span class="tag">Effects</span></a></li>
+                <li><a href="05_effects_slide.html"><span>Sliding Effect</span><span class="tag">slideToggle()</span></a></li>
+                <li><a href="06_custom_animation.html"><span>Custom Animation</span><span class="tag">animate()</span></a></li>
+                <li><a href="07_html_manipulation.html"><span>Add &amp; Remove Items</span><span class="tag">append(), remove()</span></a></li>
+                <li><a href="08_text_html_val.html"><span>text(), html() &amp; val()</span><span class="tag">Manipulation</span></a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>DOM, AJAX &amp; Forms</h2>
+            <ul>
+                <li><a href="09_dom_traversing.html"><span>DOM Traversing</span><span class="tag">parent(), siblings()</span></a></li>
+                <li><a href="10_ajax_get.html"><span>Fetch with $.get()</span><span class="tag">AJAX</span></a></li>
+                <li><a href="11_ajax_method.html"><span>Fetch with $.ajax()</span><span class="tag">AJAX</span></a></li>
+                <li><a href="12_form_validation.html"><span>Form Validation</span><span class="tag">submit(), regex</span></a></li>
+                <li><a href="13_dynamic_content.html"><span>Dynamic Content</span><span class="tag">append()</span></a></li>
+                <li><a href="14_load_external/index.html"><span>Load External HTML</span><span class="tag">.load()</span></a></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

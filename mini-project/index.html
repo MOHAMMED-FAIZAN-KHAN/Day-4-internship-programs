@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard">
+        <header class="dashboard-header">
+            <div>
+                <a class="back-link" href="../index.html">&larr; Back to Home</a>
+                <p class="eyebrow">Administration</p>
+                <h1>Student Dashboard</h1>
+            </div>
+            <div class="student-count">
+                <span id="count">0</span>
+                <small>Students</small>
+            </div>
+        </header>
+
+        <section class="form-card" aria-labelledby="formTitle">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">New entry</p>
+                    <h2 id="formTitle">Add a student</h2>
+                </div>
+            </div>
+
+            <form id="studentForm" novalidate>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" placeholder="e.g. Aarya Mehta" aria-label="Student Name" autocomplete="name">
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" placeholder="e.g. aarya@email.com" aria-label="Student Email" autocomplete="email">
+                    </div>
+
+                    <button type="submit" class="btn-primary">+ Add Student</button>
+                </div>
+                <p id="message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="records-card" aria-labelledby="recordsTitle">
+            <div class="records-header">
+                <div>
+                    <p class="eyebrow">Directory</p>
+                    <h2 id="recordsTitle">Student records</h2>
+                </div>
+                <button type="button" id="toggle" class="btn-secondary">Hide records</button>
+            </div>
+
+            <div class="table-heading" aria-hidden="true">
+                <span>Student</span>
+                <span>Email address</span>
+                <span>Action</span>
+            </div>
+
+            <ul id="studentList"></ul>
+            <p id="emptyState" class="empty-state">No students have been added yet.</p>
+        </section>
+    </main>
+
+    <div id="toast" class="toast" role="alert" aria-live="assertive">
+        <span class="toast-icon">✓</span>
+        <div>
+            <strong id="toastTitle">Success</strong>
+            <p id="toastMessage">Student added successfully.</p>
+        </div>
+        <button id="closeToast" type="button" aria-label="Close notification">×</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Sliding Effect</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 40px 20px; background: #f8fafc; color: #1e293b; }
+        button { padding: 10px 15px; border: 0; border-radius: 8px; background: #7c3aed; color: white; cursor: pointer; }
+        #content {
+            margin-top: 16px;
+            padding: 18px;
+            background: #ede9fe;
+            border: 1px solid #ddd6fe;
+            border-radius: 10px;
+            max-width: 480px;
+        }
+        .back-link { display: inline-block; margin-bottom: 16px; color: #6d28d9; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="../index.html">&larr; Back to All Examples</a>
+    <div>
+        <button id="btn">Show / Hide Details</button>
+    </div>
+    <div id="content">
+        <h3>Internship Training</h3>
+        <p>Learning jQuery with practical examples.</p>
+    </div>
+
+    <script>
+        $(function() {
+            $("#btn").click(function() {
+                $("#content").slideToggle(700);
+            });
+        });
+    </script>
+</body>
+</html>

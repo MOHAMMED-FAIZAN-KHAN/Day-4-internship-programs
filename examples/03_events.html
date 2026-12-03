@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Events</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 40px 20px; background: #fff7ed; color: #431407; }
+        input { padding: 10px 12px; margin-top: 8px; width: min(300px, 80vw); border: 1px solid #fdba74; border-radius: 8px; }
+        #msg { padding: 14px; max-width: 360px; border: 1px solid #fed7aa; border-radius: 8px; background: #fff; }
+        .back-link { display: inline-block; margin-bottom: 16px; color: #c2410c; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="../index.html">&larr; Back to All Examples</a>
+    <h2 id="msg">Hover over this card</h2>
+    <input type="text" id="name" placeholder="Type your name" aria-label="Enter your name">
+    <p id="result"></p>
+
+    <script>
+        $(function() {
+            $("#msg").mouseenter(function() {
+                $(this).css("color", "red");
+            });
+
+            $("#msg").mouseleave(function() {
+                $(this).css("color", "black");
+            });
+
+            $("#name").keyup(function() {
+                $("#result").text($(this).val());
+            });
+        });
+    </script>
+</body>
+</html>

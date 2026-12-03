@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Manipulation</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 40px 20px; background: #fdf2f8; color: #831843; }
+        button { padding: 10px 15px; margin-right: 8px; border: 0; border-radius: 8px; background: #db2777; color: white; cursor: pointer; }
+        #list { max-width: 360px; padding: 16px 16px 16px 38px; border-radius: 10px; background: #fce7f3; }
+        .back-link { display: inline-block; margin-bottom: 16px; color: #be185d; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="../index.html">&larr; Back to All Examples</a>
+    <h2>My Reading List</h2>
+    <ul id="list">
+        <li>HTML Basics</li>
+        <li>jQuery Guide</li>
+    </ul>
+
+    <button id="add">Add Item</button>
+    <button id="remove">Remove Item</button>
+
+    <script>
+        $(function() {
+            $("#add").click(function() {
+                $("#list").append("<li>JavaScript Notes</li>");
+            });
+
+            $("#remove").click(function() {
+                $("#list li:last").remove();
+            });
+        });
+    </script>
+</body>
+</html>

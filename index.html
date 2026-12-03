@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 4 - jQuery Examples &amp; Mini Project</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            padding: 32px 20px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 55%, #ecfeff 100%);
+            color: #0f172a;
+        }
+        main { width: min(980px, 100%); }
+        header { text-align: center; margin-bottom: 28px; }
+        h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.5rem); }
+        .subtitle { margin: 0; color: #64748b; }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+        .nav-card {
+            min-height: 230px;
+            display: flex;
+            flex-direction: column;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+            text-decoration: none;
+            color: #0f172a;
+            transition: transform 180ms ease, box-shadow 180ms ease;
+        }
+        .nav-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.14);
+        }
+        .card-number {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            color: #fff;
+            font-weight: bold;
+        }
+        .practice .card-number { background: #2563eb; }
+        .examples .card-number { background: #7c3aed; }
+        .project .card-number { background: #059669; }
+        .nav-card h2 { margin: 0 0 8px; font-size: 1.25rem; }
+        .nav-card p { margin: 0; line-height: 1.55; color: #64748b; }
+        .open-link { margin-top: auto; font-weight: bold; }
+        .practice .open-link { color: #1d4ed8; }
+        .examples .open-link { color: #7c3aed; }
+        .project .open-link { color: #047857; }
+        @media (max-width: 760px) {
+            body { place-items: start center; }
+            .nav-grid { grid-template-columns: 1fr; }
+            .nav-card { min-height: 190px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>jQuery Learning Portal</h1>
+            <p class="subtitle">Choose a section to begin.</p>
+        </header>
+
+        <nav class="nav-grid" aria-label="Learning sections">
+            <a class="nav-card practice" href="practice-question/index.html">
+                <span class="card-number">1</span>
+                <h2>Practice Questions</h2>
+                <p>Seven complete practical tasks covering jQuery concepts and AJAX.</p>
+                <span class="open-link">Open practice questions &rarr;</span>
+            </a>
+
+            <a class="nav-card examples" href="examples/index.html">
+                <span class="card-number">2</span>
+                <h2>Examples</h2>
+                <p>Topic-wise examples for selectors, events, effects, DOM and AJAX.</p>
+                <span class="open-link">View all examples &rarr;</span>
+            </a>
+
+            <a class="nav-card project" href="mini-project/index.html">
+                <span class="card-number">3</span>
+                <h2>Mini Project</h2>
+                <p>Student Management Dashboard with validation and dynamic records.</p>
+                <span class="open-link">Open mini project &rarr;</span>
+            </a>
+        </nav>
+    </main>
+</body>
+</html>

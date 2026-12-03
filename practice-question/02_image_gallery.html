@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #gallery { width: 420px; max-width: 100%; }
+        #gallery img { width: 100%; height: 280px; object-fit: cover; border-radius: 8px; }
+        .controls { margin-top: 12px; }
+    </style>
+</head>
+<body>
+    <main>
+        <a class="back-link" href="index.html">&larr; Back to Practice Questions</a>
+        <h2>Image Gallery</h2>
+        <div id="gallery"><img id="image" src="https://picsum.photos/id/1015/600/400" alt="Gallery image"></div>
+        <div class="controls">
+            <button id="fade">Fade Out/In</button>
+            <button id="slide">Slide Hide/Show</button>
+            <button id="next">Next Image</button>
+        </div>
+    </main>
+    <script>
+        $(function() {
+            const images = [1015, 1016, 1025, 1035];
+            let index = 0;
+
+            $("#fade").click(function() {
+                $("#image").fadeOut(500).fadeIn(500);
+            });
+
+            $("#slide").click(function() {
+                $("#image").slideToggle(600);
+            });
+
+            $("#next").click(function() {
+                index = (index + 1) % images.length;
+                $("#image").fadeOut(300, function() {
+                    $(this).attr("src", "https://picsum.photos/id/" + images[index] + "/600/400").fadeIn(300);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
